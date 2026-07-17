@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intent-First Copywriter"
+  short_description: "Write naturally without losing the author voice"
+  default_prompt: "Use $intent-first-copywriter to rewrite this draft in my voice while preserving my intent."

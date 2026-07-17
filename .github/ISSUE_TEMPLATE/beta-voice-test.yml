@@ -1,0 +1,83 @@
+name: Beta voice test
+description: Share a structured blind comparison using your own writing
+title: "[Beta voice test]: "
+labels:
+  - beta-feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing the public beta. Do not submit private writing,
+        client content, personal data, or text you do not have permission to share.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - Vietnamese
+        - Mixed language
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: content_type
+    attributes:
+      label: Content type
+      placeholder: Newsletter, social post, product update, essay...
+    validations:
+      required: true
+  - type: dropdown
+    id: samples
+    attributes:
+      label: Voice evidence supplied
+      options:
+        - No samples
+        - One sample
+        - Two or three samples
+        - More than three samples
+        - Approved before/after revisions
+    validations:
+      required: true
+  - type: input
+    id: baseline_minutes
+    attributes:
+      label: Minutes to publishable — your existing prompt
+      placeholder: "Example: 18"
+  - type: input
+    id: skill_minutes
+    attributes:
+      label: Minutes to publishable — Intent-First Copywriter
+      placeholder: "Example: 11"
+  - type: input
+    id: retained
+    attributes:
+      label: Approximate percentage of the skill output retained
+      placeholder: "Example: 70%"
+  - type: textarea
+    id: intent_drift
+    attributes:
+      label: Intent, claim, or commitment drift
+      description: List anything the skill changed, invented, strengthened, or omitted.
+    validations:
+      required: true
+  - type: textarea
+    id: voice_result
+    attributes:
+      label: Voice result
+      description: What matched your voice, and what still sounded generic or invented?
+    validations:
+      required: true
+  - type: textarea
+    id: keep_change
+    attributes:
+      label: One thing to keep and one thing to change
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication check
+      options:
+        - label: I have permission to share everything included in this issue.
+          required: true
